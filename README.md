@@ -4,8 +4,6 @@ Senior Frontend Engineer at Yandex, focused on React, TypeScript, frontend archi
 
 I build large-scale infrastructure UIs, migrate legacy frontend systems to modern React architectures, and work on tooling that improves developer productivity.
 
-Currently open to relocation opportunities in the UAE and Europe.
-
 ## Featured projects
 
 - [MooDuck](https://github.com/Ruminat/mooduck) — Telegram mood journal. React, Next.js, Express, Drizzle, Turso, pnpm, Turborepo.
